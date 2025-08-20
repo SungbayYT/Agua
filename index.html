@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Azul - Conservación del Agua</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0369a1 50%, #0ea5e9 100%);
+        }
+        .wave-shape {
+            clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body class="font-['Montserrat'] bg-gray-50">
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white wave-shape pb-32">
+        <nav class="container mx-auto px-6 py-6">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold font-['Space_Grotesk']">FUTURO AZUL</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#importancia" class="hover:text-blue-300">Importancia</a>
+                    <a href="#datos" class="hover:text-blue-300">Datos</a>
+                    <a href="#soluciones" class="hover:text-blue-300">Soluciones</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mx-auto px-6 py-20 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 font-['Space_Grotesk']">El agua es vida</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">Preservar nuestras fuentes de agua es esencial para el futuro de la humanidad</p>
+            <button class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold hover:bg-blue-100 transition duration-300">
+                ¿Cómo ayudar?
+            </button>
+        </div>
+    </section>
+
+    <!-- Importance Section -->
+    <section id="importancia" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">¿Por qué es crucial cuidar el agua?</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg card-hover transition duration-300">
+                    <div class="text-blue-500 text-5xl mb-4">💧</div>
+                    <h3 class="text-xl font-bold mb-3">Derecho humano</h3>
+                    <p class="text-gray-600">El acceso al agua potable es un derecho humano reconocido por la ONU desde 2010.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg card-hover transition duration-300">
+                    <div class="text-blue-500 text-5xl mb-4">🌍</div>
+                    <h3 class="text-xl font-bold mb-3">Escasez global</h3>
+                    <p class="text-gray-600">Más de 2 mil millones de personas viven en países con estrés hídrico.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg card-hover transition duration-300">
+                    <div class="text-blue-500 text-5xl mb-4">🔄</div>
+                    <h3 class="text-xl font-bold mb-3">Ecosistemas</h3>
+                    <p class="text-gray-600">El agua dulce sostiene el 40% de todas las especies de peces del mundo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Section -->
+    <section id="datos" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Datos impactantes</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/76bc0881-8266-4fa5-9d74-cb97d6f2afb1.png" alt="Grúa extractora de agua frente a un lago seco con grietas en la tierra" class="rounded-lg shadow-xl" />
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <div class="text-blue-600 text-xl">1</div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Consumo diario</h3>
+                                <p class="text-gray-600">Una persona promedio usa 80-100 galones de agua por día.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <div class="text-blue-600 text-xl">2</div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Desperdicio</h3>
+                                <p class="text-gray-600">Un grifo que gotea puede perder 3,000 galones al año.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <div class="text-blue-600 text-xl">3</div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Agricultura</h3>
+                                <p class="text-gray-600">El 70% del agua dulce mundial se usa para agricultura.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="soluciones" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Soluciones prácticas</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Duchas más cortas</h3>
+                    <p class="text-gray-600 mb-4">Reducir el tiempo de ducha de 10 a 5 minutos ahorra hasta 25 galones.</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69950dd9-269f-45e8-a7d8-013c702e9fb5.png" alt="Persona tomando una ducha rápida con temporizador digital mostrando 5 minutos" class="rounded-lg" />
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Electrodomésticos eficientes</h3>
+                    <p class="text-gray-600 mb-4">Lavadoras de alta eficiencia usan un 50% menos de agua.</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fe6b1f70-1445-4e0d-b39c-ecbe43e9cdfd.png" alt="Lavadora moderna con etiqueta de eficiencia energética A+++" class="rounded-lg" />
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Recolección de lluvia</h3>
+                    <p class="text-gray-600 mb-4">Sistemas simples pueden capturar agua para jardines.</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6e14c358-b12d-4fc0-a2ce-5317b4493440.png" alt="Sistema de barriles azules conectados a canaletas para recolectar agua de lluvia" class="rounded-lg" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Questions Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Preguntas sobre el cuidado del agua</h2>
+                <p class="text-gray-600">Testea tus conocimientos sobre este recurso vital</p>
+            </div>
+
+            <div class="space-y-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3">1. ¿Qué porcentaje del agua en la Tierra es agua dulce disponible para consumo humano?</h3>
+                    <p class="text-gray-600 font-medium">Respuesta: Menos del 1% del agua en la Tierra es agua dulce disponible.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3">2. ¿Cuántos litros de agua se necesitan para producir 1 kilo de carne de res?</h3>
+                    <p class="text-gray-600 font-medium">Respuesta: Se necesitan aproximadamente 15,000 litros de agua.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3">3. ¿Qué actividad humana consume la mayor cantidad de agua dulce?</h3>
+                    <p class="text-gray-600 font-medium">Respuesta: La agricultura, con cerca del 70% del consumo mundial.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3">4. ¿Qué país tiene las mayores reservas de agua dulce del mundo?</h3>
+                    <p class="text-gray-600 font-medium">Respuesta: Brasil, gracias al río Amazonas y acuíferos subterráneos.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3">5. ¿Cuál es el principal contaminante del agua dulce a nivel mundial?</h3>
+                    <p class="text-gray-600 font-medium">Respuesta: Los fertilizantes y pesticidas agrícolas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <div class="text-2xl font-bold mb-4 font-['Space_Grotesk']">FUTURO AZUL</div>
+                    <p class="text-gray-400 max-w-md">Trabajando juntos para garantizar agua limpia y disponible para las generaciones futuras.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Enlaces rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Iniciativas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Donaciones</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Voluntariado</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 Futuro Azul. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
